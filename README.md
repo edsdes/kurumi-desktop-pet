@@ -4,6 +4,15 @@
 
 **[下载 Windows 压缩包](https://github.com/edsdes/kurumi-desktop-pet/releases/latest/download/KurumiDesktopPet-Windows-x64.zip)** · [查看版本说明](https://github.com/edsdes/kurumi-desktop-pet/releases)
 
+## v0.5.2 更新
+
+- 主动搭话间隔调整为随机 5～10 分钟，取消每日次数上限。距上次搭话满 5 分钟后，切换场景时有 40% 的概率提前回应。专注静默、挂边、隐藏或面板打开时暂停。
+- 开启「主动搭话」和「桌面感知」，在支持的应用中停留约 30 秒，试着问她「我在干嘛？」。五种形态的日常台词也做了调整。
+- 「记忆回廊」可编辑共用资料，「每日手记」可按日期回顾专注记录。
+- 看题支持窗口预览、剪贴板图片、本地文字识别和可选的视觉模型分析。
+
+桌面感知和窗口文字识别默认关闭。开启 OCR 后会在本机捕获所选类别的前台窗口，可能包含隐私内容。自动识别在本机完成。手动发送图片前请确认预览和目标服务商。
+
 ## 第一次打开
 
 1. 下载 **KurumiDesktopPet-Windows-x64.zip**。Release 页面上的 “Source code” 是仓库文档，不是安装包。
