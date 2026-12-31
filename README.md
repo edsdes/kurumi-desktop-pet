@@ -89,8 +89,6 @@ Windows 10 / 11 · 64 位　｜　解压即用　｜　本地互动无需 API Ke
 
 </details>
 
-部分互动特效来自 [CrossPet](https://github.com/lokicorvus/crosspet)，Windows 压缩包内附 MIT 许可文件。
-
 ---
 
 <div align="center">
