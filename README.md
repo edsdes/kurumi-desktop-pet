@@ -9,11 +9,11 @@
 一只会从屏幕边缘探头、陪你专注，偶尔也会主动搭话的时崎狂三。
 
 [![下载 Windows 版](https://img.shields.io/badge/下载_Windows_版-x64-971D3C?style=for-the-badge&labelColor=28232C)](https://github.com/edsdes/kurumi-desktop-pet/releases/latest/download/KurumiDesktopPet-Windows-x64.zip)
-[![版本说明](https://img.shields.io/badge/版本说明-v0.5.2-C49A50?style=for-the-badge&labelColor=28232C)](https://github.com/edsdes/kurumi-desktop-pet/releases/tag/v0.5.2)
+[![版本说明](https://img.shields.io/badge/版本说明-v0.7.14-C49A50?style=for-the-badge&labelColor=28232C)](https://github.com/edsdes/kurumi-desktop-pet/releases/tag/v0.7.14)
 
 Windows 10 / 11 · 64 位　｜　解压即用　｜　本地互动无需 API Key
 
-[快速上手](#快速上手)　·　[狂三之眼](#狂三之眼)　·　[日常操作](#日常操作)　·　[常见问题](#常见问题)
+[快速上手](#快速上手)　·　[立绘互动](#立绘互动)　·　[狂三之眼](#狂三之眼)　·　[日常操作](#日常操作)　·　[常见问题](#常见问题)
 
 </div>
 
@@ -25,6 +25,14 @@ Windows 10 / 11 · 64 位　｜　解压即用　｜　本地互动无需 API Ke
 
 > [!TIP]
 > 在 Releases 页面请选择 `KurumiDesktopPet-Windows-x64.zip`。GitHub 自动生成的 Source code 压缩包只含仓库资料。运行桌宠无需安装 Node.js，请保留同目录的 `resources` 等文件。
+
+## 立绘互动
+
+**试试提裙行礼。** 在「立绘馆」选经典灵装的「背手前倾」，单击身体。她会先伸手抓住裙边，提裙低头，再睁眼看向你。趁她行礼时摸摸头，看看她怎样收手，裙摆和发尾又是怎样慢慢落下的。
+
+换成「挥手问候」可以看到手腕随前臂摆动。其他造型也有自己的动作，比如校服比心、白之女王举剑、花嫁闻花。把鼠标移到人物外面，稍等几秒就能看到待机动作。
+
+> 在「设置 → 互动方式」中开启「立绘动效与互动特效」。经典灵装还需开启「灵装互动姿势」。如果 Windows 已开启减少动画，桌宠会尊重系统设置。
 
 ## 狂三之眼
 
@@ -81,12 +89,14 @@ Windows 10 / 11 · 64 位　｜　解压即用　｜　本地互动无需 API Ke
 
 </details>
 
+部分互动特效来自 [CrossPet](https://github.com/lokicorvus/crosspet)，Windows 压缩包内附 MIT 许可文件。
+
 ---
 
 <div align="center">
 
 **无敌马 制作**　·　非官方同人作品
 
-<sub>公开版使用静态立绘和金银钟面，不含社区 Live2D 模型。角色及相关标识归相应权利人所有。</sub>
+<sub>公开版使用分层立绘和金银钟面，不含社区 Live2D 模型。角色及相关标识归相应权利人所有。</sub>
 
 </div>
